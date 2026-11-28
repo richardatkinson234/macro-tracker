@@ -1,4 +1,4 @@
-const CACHE = 'macros-v2';
+const CACHE = 'macros-v3';
 const ASSETS = ['./', './index.html', './manifest.json', './icon.svg', './chart.umd.min.js', './html5-qrcode.min.js', './usda-foods.json'];
 
 self.addEventListener('install', e => {
